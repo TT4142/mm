@@ -1,0 +1,266 @@
+{
+    "content_providers": [
+        {
+            "name": "ymail",
+            "isConnected": false
+        },
+        {
+            "name": "flickr",
+            "isConnected": false
+        },
+        {
+            "name": "facebook",
+            "isConnected": false
+        },
+        {
+            "name": "tripod",
+            "isConnected": false
+        },
+        {
+            "name": "amazon",
+            "isConnected": false
+        }
+    ],
+    "user_activity_profile": [],
+    "mail_settings": {
+        "web.searchSortBy": 2,
+        "web.hulk.showTodayAtSignIn": true,
+        "web.autoSuggestHideFacebookFooter": false,
+        "web.hulk.displayFullHeader": false,
+        "web.hulk.composeColor": "",
+        "web.actionAfterMsgMove": 3,
+        "web.lastObservedTimezone": "",
+        "web.hulk.showSenderDisplayName": true,
+        "web.hulk.displayLinkWarning": false,
+        "web.thor.autoOpenFirstMessage": false,
+        "web.systemTabs": [],
+        "web.openedTabs": [],
+        "web.sportSelectedTeam": "",
+        "deliveryBlockedSenders": {"senders": []},
+        "web.blockImages": true,
+        "ymvMobile": 0,
+        "web.timezone": "",
+        "web.showSmartViews": true,
+        "web.hulk.playSoundMode": 0,
+        "web.hulk.listSpacingType": 1,
+        "web.enableConversations": true,
+        "web.themeMode": "light",
+        "web.keyTasksPanel": [],
+        "web.markAsReadInterval": 0,
+        "secureMode": false,
+        "web.thor.showTodayAtSignIn": true,
+        "web.hulk.navAppSelected": "",
+        "web.useRichText": true,
+        "web.hulk.spellCheckBeforeSend": false,
+        "aol.web.enableConversations.gdpr": false,
+        "web.previousClientVersion": -1,
+        "web.peopleNotification": false,
+        "mailboxSize": 0,
+        "web.showCustomFolders": true,
+        "web.isUdbMigrationComplete": false,
+        "web.emailSubscriptions": [],
+        "mailOnBoard": [],
+        "web.importantNotification": false,
+        "web.confirmBeforeDelete": true,
+        "web.magicTriageTimestamp": 0,
+        "web.showCloudFilePermissionsDialog": true,
+        "web.pinnedEmails": [],
+        "web.composeFontSize": "16",
+        "web.hulk.displayColumnHeaders": true,
+        "web.hulk.composeMode": 0,
+        "web.priorityInbox": -1,
+        "web.hideLinkedinReconnect": false,
+        "web.addUnknownContact": true,
+        "web.generalSnippet": true,
+        "web.hulk.toDoLastClearedCompletedTimestamp": "",
+        "web.showEmailHistory": true,
+        "web.hulk.themeId": "default",
+        "web.unsubscribeTimestamp": 0,
+        "web.hulk.messageList": "",
+        "web.hulk.viewNewOld": false,
+        "web.hulk.autoAddOnSend": true,
+        "userActivity": {"lastAccess": [{
+            "ipAddress": "75.90.69.38",
+            "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Mobile Safari/537.36",
+            "id": "1",
+            "type": "mobile",
+            "timestamp": 1763680005093
+        }]},
+        "web.msgsListDensity": 2,
+        "web.hulk.readInPopup": false,
+        "web.collapsedSportRail": 0,
+        "web.mailTheme": "purple",
+        "web.desktopNotification": 0,
+        "vacationPreferences": {
+            "messageBody": "",
+            "endDate": 0,
+            "enabled": false,
+            "startDate": 0
+        },
+        "web.hulk.messageListHoverState": 1,
+        "web.hulk.navAppPaneSize": 0,
+        "web.hulk.accessibilityRedirect": false,
+        "web.hulk.showSendConfigPage": true,
+        "web.ymv": 4,
+        "web.hulk.themeRandom": false,
+        "buds.backups": {},
+        "web.composeShowCc": false,
+        "web.hulk.previewPaneHeight": 50,
+        "web.emojiRecentlyUsed": [],
+        "web.postcardTheme": "purple",
+        "web.expandedFolders": [],
+        "mobile.quicksilver.currentPrompt": "",
+        "web.interstitialFrequency": 1763680005015,
+        "web.thor.listSpacingType": 1,
+        "web.autoSuggestHideLinkedinFooter": false,
+        "mobileweb.showImages": false,
+        "web.norrinOnboard": [],
+        "web.hideComposeToolbar.gdpr": -1,
+        "web.hulk.enableUnsubscribing": true,
+        "web.clientBuckets": [],
+        "web.hulk.foldersVisible": true,
+        "web.mailTabs": false,
+        "web.hulk.showCcField": false,
+        "web.ccOnSend": false,
+        "web.thor.currentPrompt": "",
+        "web.hulk.addressNameSortOrder": "LastFirstEmailScreenNamePhone",
+        "web.cancelClickOnHoverDeleteCount": 0,
+        "all.tlr": 1,
+        "web.showUnsubscribeNotification": true,
+        "web.stationeryTheme": "",
+        "web.novationOnboard": [],
+        "web.magicTriageUserVisits": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+        ],
+        "web.suppressEmptyFolderVideo": 0,
+        "mobile.quicksilver.listSpacingType": 1,
+        "mobileweb.notifications": true,
+        "web.hulk.playSound": false,
+        "web.composeShowBcc": false,
+        "all.challenges": {},
+        "web.clientVersionHistory": "",
+        "web.numUnsubscribedItems": 0,
+        "web.hulk.readabilityMode": false,
+        "web.composeFontFamily": "Helvetica Neue",
+        "web.enableTweet": false,
+        "web.bccOnSend": false,
+        "web.hulk.addressListSortInfo": "",
+        "web.enableEnhancerLinkPreview": true,
+        "aol.web.msgListDensity.gdpr": -1,
+        "web.hulk.adFree": false,
+        "web.hulk.miniNavMode": false,
+        "web.enableTimeChunks.gdpr": -1,
+        "web.hulk.addressNameDisplayFormat": "LastFirstNick",
+        "web.mailPreviewPane": 0,
+        "web.hulk.itemsPerPage": 50,
+        "web.hulk.toolbarButtonType": 3,
+        "web.hulk.composeFontSize": 2,
+        "web.msgPaneVisible": 0,
+        "web.breakingNews": true,
+        "web.showAllSystemFolders": true,
+        "web.hideAd": false
+    },
+    "recent_searches": [],
+    "accounts": [{
+        "isSending": false,
+        "createTime": 1650100303,
+        "isPrimary": true,
+        "isSelected": false,
+        "linkedAccounts": [],
+        "id": "1",
+        "priority": 1000,
+        "type": "EXTERNAL",
+        "authType": "NONE",
+        "accountVerified": false,
+        "status": "DISABLED"
+    }],
+    "saved_searches": [
+        {
+            "types": ["FILTER"],
+            "accountIds": ["1"],
+            "query": "decoId:OOS acctId:1",
+            "name": "OOS",
+            "decorations": [{
+                "id": "F25",
+                "type": "FOLDER"
+            }],
+            "id": "fOOS",
+            "priority": 1000
+        },
+        {
+            "types": ["FLAG"],
+            "query": "is:unread",
+            "name": "Unread",
+            "id": "s1",
+            "priority": 500
+        },
+        {
+            "types": ["FLAG"],
+            "query": "is:starred",
+            "name": "Starred",
+            "id": "s2",
+            "priority": 500
+        },
+        {
+            "types": ["CLASSIFICATION"],
+            "query": "is:personal",
+            "name": "People",
+            "decorations": [{
+                "id": "PE",
+                "type": "NORMAL"
+            }],
+            "id": "s3",
+            "priority": 501
+        },
+        {
+            "types": ["CLASSIFICATION"],
+            "query": "is:social",
+            "name": "Social",
+            "decorations": [{
+                "id": "SO",
+                "type": "NORMAL"
+            }],
+            "id": "s4",
+            "priority": 501
+        },
+        {
+            "types": ["CLASSIFICATION"],
+            "query": "is:travel",
+            "name": "Travel",
+            "decorations": [{
+                "id": "TR",
+                "type": "NORMAL"
+            }],
+            "id": "s5",
+            "priority": 501
+        },
+        {
+            "types": ["CLASSIFICATION"],
+            "query": "is:shopping",
+            "name": "Shopping",
+            "decorations": [{
+                "id": "SH",
+                "type": "NORMAL"
+            }],
+            "id": "s6",
+            "priority": 501
+        },
+        {
+            "types": ["CLASSIFICATION"],
+            "query": "is:financial",
+            "name": "Finance",
+            "decorations": [{
+                "id": "FI",
+                "type": "NORMAL"
+            }],
+            "id": "s7",
+            "priority": 501
+        }
+    ]
+}
